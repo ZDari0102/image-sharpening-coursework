@@ -1,0 +1,54 @@
+{
+  "image": "/home/user/course_project/data/1_high_res.png",
+  "image_sha256": "e69e5808350c7984aec34fa5f3a78af9bb697d2e8a6cb8e425f5df1c1e6979be",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "os": "Linux-6.17.0-14-generic-x86_64-with-glibc2.39",
+  "processor": "x86_64",
+  "logical_cpus": 4,
+  "guest_ram_mib": 7940.1015625,
+  "numpy": "2.5.4",
+  "opencv": "5.0.0",
+  "psutil": "7.2.2",
+  "opencv_threads": 1,
+  "opencl": false,
+  "kernel": "sharpen",
+  "kernel_coefficients": [
+    [
+      0.0,
+      -1.0,
+      0.0
+    ],
+    [
+      -1.0,
+      5.0,
+      -1.0
+    ],
+    [
+      0.0,
+      -1.0,
+      0.0
+    ]
+  ],
+  "sizes": [
+    [
+      256,
+      256
+    ],
+    [
+      1024,
+      1024
+    ],
+    [
+      3840,
+      2160
+    ]
+  ],
+  "repeats": 3,
+  "expected_summary_rows": 9,
+  "warmup_calls": 1,
+  "minimum_sample_ms": 200,
+  "resize": "INTER_AREA, width x height, grayscale uint8",
+  "measured_operation": "filter response float32 including padding and allocation",
+  "rss_scope": "process lifetime peak including interpreter, imports and input loading",
+  "memory_calls": "one call per fresh process, no warmup"
+}
